@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /checkout.php
+Disallow: /cart.php
+Disallow: /success.php
+Sitemap: https://www.nevora.com/sitemap.xml

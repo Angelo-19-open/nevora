@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" role="img" aria-labelledby="t d">
+<title id="t">Logo Névora</title><desc id="d">Logo tipográfico Névora con icono de almohada de viaje, luna y avión.</desc>
+<defs>
+  <linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#C7A35F"/><stop offset="1" stop-color="#E0B96D"/></linearGradient>
+  <linearGradient id="navy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A1A2E"/><stop offset="1" stop-color="#112D4E"/></linearGradient>
+</defs>
+<rect width="680" height="220" fill="none"/>
+<g transform="translate(50,20)">
+  <path d="M95 56c-34 0-63 28-63 62 0 31 23 54 51 54 19 0 33-11 42-28 9 17 23 28 42 28 29 0 51-23 51-54 0-34-28-62-62-62-15 0-25 5-31 14-6-9-16-14-30-14z" fill="url(#navy)"/>
+  <path d="M76 87c16-18 37-13 49 8 12-21 34-26 50-8 13 14 13 38-1 51-16 14-38 8-49-13-11 21-34 27-49 13-14-13-14-37 0-51z" fill="#EAF0E4" opacity=".96"/>
+  <circle cx="125" cy="146" r="11" fill="url(#gold)"/>
+  <path d="M43 48C84 3 153-2 198 38" fill="none" stroke="url(#gold)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M205 25c-20 2-36-13-34-33 9 14 22 20 39 16-2 7-3 12-5 17z" fill="url(#gold)" transform="translate(-4,24)"/>
+  <path d="M16 80c32 34 68 51 111 53" fill="none" stroke="url(#gold)" stroke-width="5" stroke-dasharray="12 12" stroke-linecap="round"/>
+  <path d="M9 69l26 8-21 18 5-17z" fill="url(#gold)" transform="rotate(-18 18 82)"/>
+</g>
+<g transform="translate(285,70)">
+  <text x="0" y="62" font-family="Montserrat, Poppins, Arial, sans-serif" font-size="70" letter-spacing="17" fill="#0A1A2E">NÉVORA</text>
+  <line x1="18" y1="88" x2="360" y2="88" stroke="#C7A35F" stroke-width="3"/>
+  <circle cx="189" cy="88" r="7" fill="#C7A35F"/>
+  <text x="30" y="123" font-family="Montserrat, Arial, sans-serif" font-size="18" letter-spacing="9" font-weight="700" fill="#0A1A2E">DESCANSO EN MOVIMIENTO</text>
+</g>
+</svg>

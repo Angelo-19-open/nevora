@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 720" role="img" aria-label="Almohada de viaje Névora con estilo premium">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF9EF"/><stop offset="1" stop-color="#F3ECDE"/></linearGradient>
+  <linearGradient id="navy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07172B"/><stop offset="1" stop-color="#102B4D"/></linearGradient>
+  <linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#B88A3E"/><stop offset="1" stop-color="#D8B36A"/></linearGradient>
+  <filter id="shadow" x="-25%" y="-25%" width="150%" height="150%"><feDropShadow dx="0" dy="32" stdDeviation="32" flood-color="#07172B" flood-opacity=".22"/></filter>
+</defs>
+<rect width="980" height="720" rx="54" fill="url(#bg)"/>
+<circle cx="810" cy="135" r="90" fill="#B0BCA9" opacity=".18"/>
+<circle cx="220" cy="590" r="128" fill="#C7A35F" opacity=".13"/>
+<path d="M148 202C260 68 492 54 646 158" fill="none" stroke="url(#gold)" stroke-width="9" stroke-linecap="round"/>
+<path d="M706 92c-31 5-58-19-55-50 15 22 37 31 64 23-3 11-5 19-9 27z" fill="url(#gold)" opacity=".96"/>
+<path d="M105 476c100 75 242 110 420 89" fill="none" stroke="url(#gold)" stroke-width="6" stroke-linecap="round" stroke-dasharray="18 18" opacity=".86"/>
+<path d="M112 421l58 17-49 39 14-37z" fill="url(#gold)" transform="rotate(-15 132 444)"/>
+<g filter="url(#shadow)" transform="translate(190 188)">
+  <path d="M282 72c-112 0-208 91-208 203 0 103 75 177 170 177 62 0 108-36 139-92 31 56 77 92 139 92 95 0 170-74 170-177 0-112-96-203-208-203-47 0-82 16-101 46-20-30-54-46-101-46z" fill="url(#navy)"/>
+  <path d="M221 170c52-58 121-44 161 26 39-70 111-84 163-26 43 48 43 125-4 166-53 47-126 26-159-43-34 69-107 90-159 43-47-41-47-118-2-166z" fill="#EAF0E4"/>
+  <circle cx="382" cy="404" r="36" fill="url(#gold)"/>
+  <circle cx="382" cy="404" r="14" fill="#F8F1E7" opacity=".38"/>
+</g>
+<g transform="translate(75 70)">
+  <rect width="194" height="48" rx="24" fill="#07172B"/>
+  <text x="24" y="31" font-family="Montserrat,Arial,sans-serif" font-size="20" font-weight="800" fill="#fff">NÉVORA</text>
+</g>
+<g transform="translate(630 510)">
+  <rect width="242" height="74" rx="28" fill="#07172B"/>
+  <text x="34" y="31" font-family="Montserrat,Arial,sans-serif" font-size="16" font-weight="800" fill="#D8B36A">Desde</text>
+  <text x="34" y="58" font-family="Montserrat,Arial,sans-serif" font-size="31" font-weight="900" fill="#fff">S/ 49.90</text>
+</g>
+<text x="92" y="640" font-family="Montserrat,Arial,sans-serif" font-size="23" font-weight="700" fill="#102B4D" opacity=".74">Almohada ergonómica de viaje · cómoda, ligera y lista para despegar</text>
+</svg>
